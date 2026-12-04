@@ -6,7 +6,9 @@
 ![GUI](https://img.shields.io/badge/GUI-wxWidgets-2A5DB0)
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 
-*Last updated: 25 Sep 2026*
+*Last updated: 4 Dec 2026*
+
+> **PDFBoss is retired (4 Dec 2026).** There will be no further releases, fixes or support. The last release still works and stays available on the [releases page](https://github.com/Flinterpop/PDFBoss/releases), and the source stays here under the AGPL-3.0-or-later licence for anyone who wants to carry it on. The app's update check will keep reporting that you are up to date. Everything below describes the app as it was at its last release.
 
 A small desktop app that lets you browse PDFs by topic. It was called **PDF Sherpa** until v2.4.0; an installed PDF Sherpa updates itself onto PDFBoss.
 
